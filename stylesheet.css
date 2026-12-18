@@ -20,9 +20,16 @@ h1 span{margin-left:.35em;font-family:var(--cjk);font-size:.7em;font-weight:400;
 .contact{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:20px;font-weight:600}
 
 section{margin-top:60px}
+.news{margin-top:46px}
+.news+#research{margin-top:48px}
 .section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 24px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
 h2{margin:0;font-size:21px;line-height:1.3;font-weight:600}
 .section-note{margin:0;font-size:14px;color:var(--muted)}
+.news-list{list-style:none;margin:14px 0 0;padding:0;display:grid;row-gap:8px}
+.news-list li{display:grid;grid-template-columns:86px minmax(0,1fr);column-gap:18px;align-items:baseline;font-size:15.5px;line-height:1.55}
+.news-list time{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.news-list p{margin:0;color:var(--ink-2)}
+.news-list strong{color:var(--ink)}
 
 .paper{display:grid;grid-template-columns:216px minmax(0,1fr);column-gap:28px;align-items:start;padding-top:30px}
 .paper-media-link{display:block;border-radius:6px;text-decoration:none}
@@ -34,6 +41,7 @@ h3 a{color:var(--ink)}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:9px;font-size:15px}
 .meta span{color:var(--muted)}
 .meta .status{padding:0 8px;border-radius:4px;background:var(--tint);color:var(--ink-2);font-size:13px;line-height:1.75}
+.meta strong.status{background:#e9f2f7;color:#00537a}
 .tldr{margin:9px 0 0;font-size:15px;line-height:1.55;color:var(--ink-2)}
 .tldr strong{color:var(--ink)}
 
@@ -79,6 +87,9 @@ h3 a{color:var(--ink)}
   .portrait{grid-row:1;width:132px;margin:0 0 24px;aspect-ratio:1}
   h1 span{display:block;margin:4px 0 0;font-size:.68em}
   section{margin-top:48px}
+  .news{margin-top:40px}
+  .news+#research{margin-top:44px}
+  .news-list li{grid-template-columns:74px minmax(0,1fr);column-gap:12px;font-size:15px}
   .paper{grid-template-columns:1fr;row-gap:14px;padding-top:30px}
   .paper-media-link{max-width:440px}
   .paper-media{max-width:440px}
